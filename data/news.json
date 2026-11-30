@@ -1,6 +1,36 @@
 {
-  "updated": "2026-11-30T04:35:32.739212",
+  "updated": "2026-11-30T20:34:05.129447",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "description": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+      "image": "data/images/fac010f77291409a6bb003f7f9e36f4c.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "image": "data/images/4787e92360c0c6241f630450a23d80b7.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "description": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "image": "data/images/fbb0363a78d64b4c36f8b79f8caabf67.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -19,36 +49,6 @@
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
       "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
       "image": "data/images/4c3a408aacdfab898535cbdfcf23d58b.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "description": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "description": "",
-      "image": "data/images/5f0cc1c4f50c097af382064f03b9572b.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "description": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "image": "data/images/d207e8b8e1cfd47b8f0056c0ba7d1b9b.png",
       "summary": "Summary unavailable."
     },
     {
@@ -104,6 +104,46 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "published": "Mon, 30 Nov 2026 16:17:39 GMT",
+      "description": "",
+      "image": "data/images/dea15c7ebbd5aa19879537d9e8e1e383.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published": "Mon, 30 Nov 2026 15:10:01 GMT",
+      "description": "",
+      "image": "data/images/df8cfa03e5642f952d46fe2f68274a58.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published": "Mon, 30 Nov 2026 13:56:10 GMT",
+      "description": "",
+      "image": "data/images/62c102e84868c5dacd9e31532a882fcd.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published": "Mon, 30 Nov 2026 11:16:32 GMT",
+      "description": "",
+      "image": "data/images/31e2a8f18ba7a8cad091834d90557a3b.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "url": "https://huggingface.co/blog/video-trainium3",
       "published": "Fri, 27 Nov 2026 00:00:00 GMT",
@@ -112,83 +152,63 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "published": "Thu, 26 Nov 2026 11:37:17 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "published": "2026-11-30T18:11:45",
       "description": "",
-      "image": "data/images/73053799882073dfccaec8b0d481667b.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published": "Thu, 26 Nov 2026 05:05:36 GMT",
-      "description": "",
-      "image": "data/images/c1152ae5a5e940a19d54d9500594d41d.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "published": "Thu, 26 Nov 2026 00:00:00 GMT",
-      "description": "",
-      "image": "data/images/bff1d3a850692d01a20b811e1ce56925.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "published": "Wed, 25 Nov 2026 18:52:55 GMT",
-      "description": "",
-      "image": "data/images/328244fef4880c63da929a898b5be1f0.png",
+      "image": "data/images/0304ba0e51b2ef8fd6b874d95e43e8ae.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "published": "2026-11-29T17:02:54",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "published": "2026-11-30T13:00:19",
       "description": "",
-      "image": "https://bencane.com/assets/images/posts/2026-11-25-failover-often.png",
+      "image": "https://weights-as-code.pages.dev/og.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "published": "2026-11-30T01:08:47",
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "published": "2026-11-30T19:48:01",
       "description": "",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "published": "2026-11-29T18:35:02",
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "published": "2026-11-30T18:13:02",
       "description": "",
-      "image": "data/images/4231689b511dbe87f6e67c26586fed7f.png",
+      "image": "https://pbs.twimg.com/media/HYXlqZ8XoAAVs6p?format=webp&name=large",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "published": "2026-11-24T21:49:50",
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "published": "2026-11-30T17:47:14",
       "description": "",
-      "image": "data/images/9ce9d709e054e64d8f87dd1e732df7be.png",
+      "image": "https://gentable.ai/opengraph-image?3d3de3b4a19b3e31",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "The TV Mahjong Game: Straight and to the Point",
+      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+      "published": "2026-11-30T15:06:39",
+      "description": "",
+      "image": "https://nicole.express/assets/img/jongoac/cheer.png",
       "summary": "Summary unavailable."
     }
   ],
