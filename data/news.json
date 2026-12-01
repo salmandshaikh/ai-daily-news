@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:34:05.129447",
+  "updated": "2026-12-01T12:25:38.375476",
   "articles": [
     {
       "source": "RSS",
@@ -104,6 +104,16 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published": "Mon, 30 Nov 2026 22:15:02 GMT",
+      "description": "",
+      "image": "data/images/6ff0d20bd88a1b6ede0f9b37f0fd0f7a.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "published": "Mon, 30 Nov 2026 16:17:39 GMT",
@@ -142,33 +152,13 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "published": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "description": "",
-      "image": "data/images/36ad71bdca445a411c70c5c2bd202c74.png",
-      "summary": "Summary unavailable."
-    },
-    {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "published": "2026-11-30T18:11:45",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "published": "2026-12-01T03:08:58",
       "description": "",
-      "image": "data/images/0304ba0e51b2ef8fd6b874d95e43e8ae.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "published": "2026-11-30T13:00:19",
-      "description": "",
-      "image": "https://weights-as-code.pages.dev/og.png",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
       "summary": "Summary unavailable."
     },
     {
@@ -184,38 +174,58 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-      "published": "2026-11-30T18:13:02",
+      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "published": "2026-11-28T18:17:16",
       "description": "",
-      "image": "https://pbs.twimg.com/media/HYXlqZ8XoAAVs6p?format=webp&name=large",
+      "image": "https://i.cbc.ca/ais/6b199835-2f82-4b36-b126-8b4f585c23b5,1795813252468/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1536%2C864%29%3BResize%3D620",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Compare AI models side by side in a spreadsheet format",
-      "url": "https://gentable.ai/",
-      "published": "2026-11-30T17:47:14",
+      "title": "The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives",
+      "url": "https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/",
+      "published": "2026-11-29T00:03:16",
       "description": "",
-      "image": "https://gentable.ai/opengraph-image?3d3de3b4a19b3e31",
+      "image": "https://cdn.tuko.co.ke/images/1200x675/bee5e79eea0209f3.jpeg?v=1",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "The TV Mahjong Game: Straight and to the Point",
-      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-      "published": "2026-11-30T15:06:39",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "published": "2026-11-30T18:49:06",
       "description": "",
-      "image": "https://nicole.express/assets/img/jongoac/cheer.png",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "published": "2026-11-30T18:11:45",
+      "description": "",
+      "image": "data/images/0304ba0e51b2ef8fd6b874d95e43e8ae.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "published": "2026-12-01T02:45:29",
+      "description": "",
+      "image": "https://bloximages.newyork1.vip.townnews.com/local3news.com/content/tncms/assets/v3/editorial/1/94/194bc6e5-67cd-57e0-9cf9-ee66f381e067/6b0e2ec1e4278.preview.jpg?crop=1068%2C561%2C0%2C79",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "speakers": [
       "Alex",
       "Jordan"
