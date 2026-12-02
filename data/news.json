@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-01T12:25:38.375476",
+  "updated": "2026-12-02T13:19:11.260022",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "image": "data/images/3c058651c4a1675cedb68159218f0094.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -43,12 +53,22 @@
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
-      "image": "data/images/4c3a408aacdfab898535cbdfcf23d58b.png",
+      "source_name": "Google DeepMind News",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "description": "",
+      "image": "data/images/d9ed7a6fe214b5c319f086882389f490.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Google DeepMind News",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "image": "data/images/e1920d18e803ec929d4bb7fd35f001c8.png",
       "summary": "Summary unavailable."
     },
     {
@@ -83,22 +103,22 @@
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "published": "Wed, 18 Nov 2026 18:13:42 +0000",
+      "source_name": "Hugging Face - Blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published": "Tue, 01 Dec 2026 15:56:55 GMT",
       "description": "",
-      "image": "data/images/0743629c0d4b893443d363d66d03ddc6.png",
+      "image": "data/images/9c3e5e4932eca21a35fe69b6f3c687e6.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "published": "Thu, 12 Nov 2026 18:00:50 +0000",
+      "source_name": "Hugging Face - Blog",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "Tue, 01 Dec 2026 15:50:26 GMT",
       "description": "",
-      "image": "data/images/38175eff0d4f332db341b290e0eae09d.png",
+      "image": "data/images/04f771cbe8f7082411fe9747db6d2953.png",
       "summary": "Summary unavailable."
     },
     {
@@ -109,16 +129,6 @@
       "published": "Mon, 30 Nov 2026 22:15:02 GMT",
       "description": "",
       "image": "data/images/6ff0d20bd88a1b6ede0f9b37f0fd0f7a.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "published": "Mon, 30 Nov 2026 16:17:39 GMT",
-      "description": "",
-      "image": "data/images/dea15c7ebbd5aa19879537d9e8e1e383.png",
       "summary": "Summary unavailable."
     },
     {
@@ -142,90 +152,110 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "published": "Mon, 30 Nov 2026 11:16:32 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "published": "2026-12-02T08:41:23",
       "description": "",
-      "image": "data/images/31e2a8f18ba7a8cad091834d90557a3b.png",
+      "image": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "published": "2026-12-01T03:08:58",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "published": "2026-12-02T11:52:13",
       "description": "",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
+      "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "published": "2026-11-30T19:48:01",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "published": "2026-12-01T17:52:30",
       "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
-      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
-      "published": "2026-11-28T18:17:16",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "published": "2026-12-02T01:56:11",
       "description": "",
-      "image": "https://i.cbc.ca/ais/6b199835-2f82-4b36-b126-8b4f585c23b5,1795813252468/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C1536%2C864%29%3BResize%3D620",
+      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives",
-      "url": "https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/",
-      "published": "2026-11-29T00:03:16",
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "published": "2026-12-02T12:00:58",
       "description": "",
-      "image": "https://cdn.tuko.co.ke/images/1200x675/bee5e79eea0209f3.jpeg?v=1",
+      "image": "data/images/917e6ce91daf1acec09fa7b58909651c.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "published": "2026-11-30T18:49:06",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "published": "2026-12-01T18:05:55",
       "description": "",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "published": "2026-11-30T18:11:45",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "published": "2026-12-02T02:30:49",
       "description": "",
-      "image": "data/images/0304ba0e51b2ef8fd6b874d95e43e8ae.png",
+      "image": "https://opengraph.githubassets.com/06a4c5186003b2f514d6078a05cb7d428c0e6bd72b786e63a23575edb8280d9b/Vinay-Umrethe/heretic",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-      "published": "2026-12-01T02:45:29",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "published": "2026-12-01T16:27:59",
       "description": "",
-      "image": "https://bloximages.newyork1.vip.townnews.com/local3news.com/content/tncms/assets/v3/editorial/1/94/194bc6e5-67cd-57e0-9cf9-ee66f381e067/6b0e2ec1e4278.preview.jpg?crop=1068%2C561%2C0%2C79",
+      "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "published": "2026-12-01T21:20:01",
+      "description": "",
+      "image": "https://caveman.so/news/introducing-caveling-2-mini/og.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "published": "2026-11-29T12:59:16",
+      "description": "",
+      "image": "data/images/26217a26e19edad32ae3164737a361b0.png",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "speakers": [
       "Alex",
       "Jordan"
