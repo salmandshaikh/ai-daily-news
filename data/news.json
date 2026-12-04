@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-03T17:35:37.115225",
+  "updated": "2026-12-04T10:01:58.985506",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "image": "data/images/ab9f1f64d62bbc2e2d9977fb65babe54.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -9,6 +19,16 @@
       "published": "Thu, 03 Dec 2026 14:00:00 GMT",
       "description": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
       "image": "data/images/56263054da3af8611e7a746054532d5b.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
+      "image": "data/images/4f67f205ecbe534aa1dcb154c988ad0a.png",
       "summary": "Summary unavailable."
     },
     {
@@ -29,26 +49,6 @@
       "published": "Wed, 02 Dec 2026 20:00:00 GMT",
       "description": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "image": "data/images/c41df0e1ac7eee50504afaf87008157c.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "image": "data/images/381e1a648a67f117c27a93cab88c3b06.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
-      "image": "data/images/3fa49e12d86583e18d290131088f437a.png",
       "summary": "Summary unavailable."
     },
     {
@@ -104,6 +104,16 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/9223471184d59f76cc22031f7ed05c47.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "published": "Thu, 03 Dec 2026 15:55:32 GMT",
@@ -142,19 +152,29 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "published": "Tue, 01 Dec 2026 15:50:26 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published": "2026-12-04T07:24:44",
       "description": "",
-      "image": "data/images/04f771cbe8f7082411fe9747db6d2953.png",
+      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "How Far Behind Are Open-Weight Models?",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "published": "2026-12-04T00:55:48",
+      "description": "",
+      "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "How far behind are open-weight models?",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "published": "2026-12-03T16:22:57",
       "description": "",
@@ -164,58 +184,78 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "published": "2026-12-03T14:43:06",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "published": "2026-12-03T17:20:53",
       "description": "",
-      "image": "https://storage.ghost.io/c/29/e8/29e80d64-2cf5-435f-9e09-e2a1fb93997f/content/images/2026/11/feedabee_zoomed_out_55.png",
+      "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: Nixorium \u2013 NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "published": "2026-12-03T14:15:12",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "published": "2026-12-04T09:34:13",
       "description": "",
-      "image": "https://opengraph.githubassets.com/bbd9853c13651c5ef4751358b877e9f2cf398f37d1ac9975b4770166ebf8774e/giovantenne/nixorium",
+      "image": "data/images/f591d1f2ed321867804d0a855a1b13e9.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "published": "2026-12-03T08:18:38",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "published": "2026-12-03T18:29:02",
       "description": "",
-      "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
+      "image": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-      "url": "https://jiga.io/about-us/",
-      "published": "2026-12-03T07:00:05",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "published": "2026-12-03T15:52:34",
       "description": "",
-      "image": "https://jiga.io/wp-content/uploads/2026/07/About-us-web-preview-V2.jpg",
+      "image": "https://opengraph.githubassets.com/e8e14a9764747fb81a3297aa90913ca5c2f99212142e0a65718c070256d8c95e/MiniMax-AI/MiniMax-M4",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "published": "2026-12-02T21:26:00",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "published": "2026-12-03T17:32:51",
       "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "image": "https://openeurollm.eu/opengraph-image.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "published": "2026-12-02T21:04:24",
+      "description": "",
+      "image": "https://www.thedrive.com/wp-content/uploads/2026/12/jeep-chatgpt.jpg?w=1200",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "published": "2026-12-04T04:14:12",
+      "description": "",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "speakers": [
       "Alex",
       "Jordan"
