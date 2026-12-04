@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-04T10:01:58.985506",
+  "updated": "2026-12-04T19:57:20.580459",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Expanding AI access for California\u2019s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "image": "data/images/407836d53bd3fef38aec3269589ce708.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -39,16 +49,6 @@
       "published": "Wed, 02 Dec 2026 20:00:00 GMT",
       "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "image": "data/images/acc91344bbad36c1cf27ba67f42a6837.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "description": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "image": "data/images/c41df0e1ac7eee50504afaf87008157c.png",
       "summary": "Summary unavailable."
     },
     {
@@ -104,6 +104,16 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "description": "",
+      "image": "data/images/af61be0eba959d1a4cc8aa198e4d7a97.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
       "published": "Fri, 04 Dec 2026 00:00:00 GMT",
@@ -142,53 +152,53 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "published": "2026-12-04T16:00:11",
       "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "image": "data/images/069c8daa0d02fdfaa5f3d97d1b95693c.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "published": "2026-12-04T07:24:44",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "published": "2026-12-04T18:03:19",
       "description": "",
-      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "published": "2026-12-04T00:55:48",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "published": "2026-12-04T19:33:25",
       "description": "",
-      "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+      "image": "https://opengraph.githubassets.com/65f534ea48b68555a8c3fef21dc71dd5e53ce1c0caa0607b4a88d5a58e1b32c6/needlestack/lest-c64",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "published": "2026-12-03T16:22:57",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "published": "2026-12-04T19:32:35",
       "description": "",
-      "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+      "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "published": "2026-12-03T17:20:53",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "published": "2026-12-04T13:35:38",
       "description": "",
-      "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+      "image": "data/images/354412127bbc1ebab398cd5a5174ebda.png",
       "summary": "Summary unavailable."
     },
     {
@@ -204,51 +214,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "published": "2026-12-03T18:29:02",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "published": "2026-12-04T13:52:04",
       "description": "",
-      "image": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe",
+      "image": "data/images/9c2ac75f3ddd0f287bd0c0b3941668b9.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "published": "2026-12-03T15:52:34",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "published": "2026-12-03T16:22:57",
       "description": "",
-      "image": "https://opengraph.githubassets.com/e8e14a9764747fb81a3297aa90913ca5c2f99212142e0a65718c070256d8c95e/MiniMax-AI/MiniMax-M4",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "published": "2026-12-03T17:32:51",
-      "description": "",
-      "image": "https://openeurollm.eu/opengraph-image.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "published": "2026-12-02T21:04:24",
-      "description": "",
-      "image": "https://www.thedrive.com/wp-content/uploads/2026/12/jeep-chatgpt.jpg?w=1200",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "published": "2026-12-04T04:14:12",
-      "description": "",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+      "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
       "summary": "Summary unavailable."
     }
   ],
