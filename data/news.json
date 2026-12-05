@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-05T12:43:46.934208",
+  "updated": "2026-12-05T22:31:07.949771",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+      "image": "data/images/46d60c3ff1d2674bc519363d28f1bdf5.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -39,16 +49,6 @@
       "published": "Thu, 03 Dec 2026 14:00:00 GMT",
       "description": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
       "image": "data/images/56263054da3af8611e7a746054532d5b.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
-      "image": "data/images/4f67f205ecbe534aa1dcb154c988ad0a.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,91 +154,71 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "published": "2026-12-05T00:32:42",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T17:22:31",
       "description": "",
-      "image": "data/images/981b2ba6a07e918124f9bcfbb37f0263.png",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "published": "2026-12-04T16:00:11",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "published": "2026-12-05T21:20:56",
       "description": "",
-      "image": "data/images/069c8daa0d02fdfaa5f3d97d1b95693c.png",
+      "image": "data/images/3b6dfe6bb2626ab9297c46c457dd883b.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "published": "2026-12-05T01:02:50",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "published": "2026-12-05T14:23:49",
       "description": "",
-      "image": "https://andonlabs.com/mmm_bench_og.webp",
+      "image": "data/images/c602d2a0bbf5d5de26dbcecb944f294b.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "published": "2026-12-05T10:43:18",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "published": "2026-12-05T13:36:57",
       "description": "",
-      "image": "data/images/ee5af1cc1d69f14f04799c212643ba12.png",
+      "image": "https://kidger.site/images/avatar2.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "published": "2026-12-04T22:01:24",
+      "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "published": "2026-12-05T21:38:56",
       "description": "",
-      "image": "data/images/dc4e27172b23a4ecbce3ab3b46ec9975.png",
+      "image": "https://d20bench.com/images/share.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "published": "2026-12-04T07:24:44",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "published": "2026-12-05T13:06:08",
       "description": "",
-      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+      "image": "https://opengraph.githubassets.com/fcadf2e7f3e10805cb36764d54419c9841a76d38b9e89dad24f86659ed644ce3/openai/mcpfs",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "published": "2026-12-04T18:03:19",
+      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+      "published": "2026-12-02T20:40:43",
       "description": "",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "published": "2026-12-05T01:56:13",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/b2db5592b17c040f6dbf96e61af2043a7520256e0ddd5d4f20791cb558da1342/openai/math",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "published": "2026-12-04T09:34:13",
-      "description": "",
-      "image": "data/images/f591d1f2ed321867804d0a855a1b13e9.png",
+      "image": "data/images/c75b30bb9557f3f8625cd146ab14c755.png",
       "summary": "Summary unavailable."
     }
   ],
