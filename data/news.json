@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:08:58.861380",
+  "updated": "2026-12-05T12:43:46.934208",
   "articles": [
     {
       "source": "RSS",
@@ -174,31 +174,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "published": "2026-12-05T01:56:13",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "published": "2026-12-05T01:02:50",
       "description": "",
-      "image": "https://opengraph.githubassets.com/2cbf7bb0ccc22f3cb214a99a63710bfc3bba4d23946dd15fb479aac2f443a886/openai/math",
+      "image": "https://andonlabs.com/mmm_bench_og.webp",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "published": "2026-12-05T01:08:51",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "published": "2026-12-05T10:43:18",
       "description": "",
-      "image": "https://opengraph.githubassets.com/2cbf7bb0ccc22f3cb214a99a63710bfc3bba4d23946dd15fb479aac2f443a886/openai/math",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "published": "2026-12-04T18:03:19",
-      "description": "",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+      "image": "data/images/ee5af1cc1d69f14f04799c212643ba12.png",
       "summary": "Summary unavailable."
     },
     {
@@ -214,16 +204,6 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "published": "2026-12-04T19:32:35",
-      "description": "",
-      "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
       "title": "Intellectual Debt After Generative AI",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "published": "2026-12-04T07:24:44",
@@ -234,21 +214,31 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "published": "2026-12-04T09:34:13",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "published": "2026-12-04T18:03:19",
       "description": "",
-      "image": "data/images/f591d1f2ed321867804d0a855a1b13e9.png",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "published": "2026-12-04T19:33:25",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "published": "2026-12-05T01:56:13",
       "description": "",
-      "image": "https://opengraph.githubassets.com/7571ada0f1cd3e7687649515d8f61b199771122cb25acf4a504a1a1cbaa0cd0a/needlestack/lest-c64",
+      "image": "https://opengraph.githubassets.com/b2db5592b17c040f6dbf96e61af2043a7520256e0ddd5d4f20791cb558da1342/openai/math",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "published": "2026-12-04T09:34:13",
+      "description": "",
+      "image": "data/images/f591d1f2ed321867804d0a855a1b13e9.png",
       "summary": "Summary unavailable."
     }
   ],
