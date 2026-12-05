@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:57:20.580459",
+  "updated": "2026-12-05T02:08:58.861380",
   "articles": [
     {
       "source": "RSS",
@@ -9,6 +9,16 @@
       "published": "Fri, 04 Dec 2026 16:00:00 GMT",
       "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "image": "data/images/407836d53bd3fef38aec3269589ce708.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "image": "data/images/4b6ebcadeb3853a7dd3d48451642f212.png",
       "summary": "Summary unavailable."
     },
     {
@@ -39,16 +49,6 @@
       "published": "Thu, 03 Dec 2026 08:00:00 GMT",
       "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
       "image": "data/images/4f67f205ecbe534aa1dcb154c988ad0a.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "image": "data/images/acc91344bbad36c1cf27ba67f42a6837.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,11 +154,41 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "published": "2026-12-05T00:32:42",
+      "description": "",
+      "image": "data/images/981b2ba6a07e918124f9bcfbb37f0263.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "published": "2026-12-04T16:00:11",
       "description": "",
       "image": "data/images/069c8daa0d02fdfaa5f3d97d1b95693c.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "published": "2026-12-05T01:56:13",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/2cbf7bb0ccc22f3cb214a99a63710bfc3bba4d23946dd15fb479aac2f443a886/openai/math",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "published": "2026-12-05T01:08:51",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/2cbf7bb0ccc22f3cb214a99a63710bfc3bba4d23946dd15fb479aac2f443a886/openai/math",
       "summary": "Summary unavailable."
     },
     {
@@ -174,11 +204,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "published": "2026-12-04T19:33:25",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "published": "2026-12-04T22:01:24",
       "description": "",
-      "image": "https://opengraph.githubassets.com/65f534ea48b68555a8c3fef21dc71dd5e53ce1c0caa0607b4a88d5a58e1b32c6/needlestack/lest-c64",
+      "image": "data/images/dc4e27172b23a4ecbce3ab3b46ec9975.png",
       "summary": "Summary unavailable."
     },
     {
@@ -194,11 +224,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "published": "2026-12-04T13:35:38",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published": "2026-12-04T07:24:44",
       "description": "",
-      "image": "data/images/354412127bbc1ebab398cd5a5174ebda.png",
+      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
       "summary": "Summary unavailable."
     },
     {
@@ -214,28 +244,18 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "published": "2026-12-04T13:52:04",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "published": "2026-12-04T19:33:25",
       "description": "",
-      "image": "data/images/9c2ac75f3ddd0f287bd0c0b3941668b9.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "published": "2026-12-03T16:22:57",
-      "description": "",
-      "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+      "image": "https://opengraph.githubassets.com/7571ada0f1cd3e7687649515d8f61b199771122cb25acf4a504a1a1cbaa0cd0a/needlestack/lest-c64",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "speakers": [
       "Alex",
       "Jordan"
