@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-08T04:41:30.992777",
+  "updated": "2026-12-08T20:13:42.131699",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "image": "data/images/de9d941819e1c53a93e0b1bdb7ff817d.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+      "image": "data/images/b5a35ae97fbcd85ce711368cb230b555.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -33,22 +53,12 @@
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "image": "data/images/ab9f1f64d62bbc2e2d9977fb65babe54.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "description": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
-      "image": "data/images/56263054da3af8611e7a746054532d5b.png",
+      "source_name": "Google DeepMind News",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "description": "",
+      "image": "data/images/adf313b29c99630ccc58eb8d60e08cab.png",
       "summary": "Summary unavailable."
     },
     {
@@ -93,12 +103,22 @@
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "published": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "source_name": "Hugging Face - Blog",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published": "Tue, 08 Dec 2026 20:06:21 GMT",
       "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "image": "data/images/ea0040344a506c290600cb32588bf2c9.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/520217838bb0492423287aa7318a830d.png",
       "summary": "Summary unavailable."
     },
     {
@@ -132,53 +152,53 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "published": "Thu, 03 Dec 2026 15:55:32 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "published": "2026-12-08T17:00:16",
       "description": "",
-      "image": "data/images/38882ebedcaaf85f003191aff1e7715c.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "published": "Thu, 03 Dec 2026 05:01:31 GMT",
-      "description": "",
-      "image": "data/images/2ec6b65788adc80746f4b7c556ded5a1.png",
+      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
-      "published": "2026-12-08T02:03:23",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "published": "2026-12-08T19:15:16",
       "description": "",
-      "image": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+      "image": "https://substackcdn.com/image/fetch/$s_!WMrW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F825cc8d2-b08a-4941-9a8d-48c73d56d5bd_1200x630.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "published": "2026-12-07T11:35:17",
+      "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "published": "2026-12-08T12:47:36",
       "description": "",
-      "image": "https://www.teamviewer.com/poster.png",
+      "image": "https://opengraph.githubassets.com/aac6f22c742e82faf72585337362537afc032d4ed2173b20005e27c16e17697e/riseandignite/minimail",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "published": "2026-12-06T00:55:53",
+      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "published": "2026-12-07T23:34:06",
       "description": "",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia",
+      "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "published": "2026-12-08T11:43:29",
+      "description": "",
+      "image": "data/images/9c6c6b4652c86496cede2501872d435a.png",
       "summary": "Summary unavailable."
     }
   ],
