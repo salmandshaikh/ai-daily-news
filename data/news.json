@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-09T04:23:24.811269",
+  "updated": "2026-12-09T22:49:16.284015",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "image": "data/images/0274cfe238bcbb42f10ec5210c7f3dd3.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "image": "data/images/1ae3040602e299438790dab509744e3f.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "image": "data/images/b62c466a5ac23c1c7e45d9d86bbe03e3.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -19,36 +49,6 @@
       "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "image": "data/images/de9d941819e1c53a93e0b1bdb7ff817d.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
-      "image": "data/images/b5a35ae97fbcd85ce711368cb230b555.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
-      "image": "data/images/46d60c3ff1d2674bc519363d28f1bdf5.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Expanding AI access for California\u2019s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "image": "data/images/407836d53bd3fef38aec3269589ce708.png",
       "summary": "Summary unavailable."
     },
     {
@@ -104,6 +104,36 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published": "Wed, 09 Dec 2026 19:14:53 GMT",
+      "description": "",
+      "image": "data/images/3138038f6563ab0611365b74e9c44cea.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "description": "",
+      "image": "data/images/bcbd5426a0b5bf67b5c95558dc14014e.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/4ba19adf024e57c0d94b1eca425211c0.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "url": "https://huggingface.co/blog/allenai/specter3",
       "published": "Tue, 08 Dec 2026 20:06:21 GMT",
@@ -122,33 +152,43 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "published": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "published": "2026-12-09T21:16:45",
       "description": "",
-      "image": "data/images/b3698c9acbf5690b2d8e89ba1a6bbd45.png",
+      "image": "data/images/175d6d4d4cb4ca6e0ac1ad49fdf6d1b6.png",
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "published": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "published": "2026-12-09T14:59:58",
       "description": "",
-      "image": "data/images/af61be0eba959d1a4cc8aa198e4d7a97.png",
+      "image": "data/images/07c521f9d24b956a3120099d6cbde54d.png",
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "published": "2026-12-09T18:43:50",
       "description": "",
-      "image": "data/images/9223471184d59f76cc22031f7ed05c47.png",
+      "image": "https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&name=medium",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "published": "2026-12-09T13:21:22",
+      "description": "",
+      "image": "data/images/96394f16ee08c03ef3a6d5a7e2c8cede.png",
       "summary": "Summary unavailable."
     },
     {
@@ -164,31 +204,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "published": "2026-12-08T17:00:16",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "published": "2026-12-09T18:48:27",
       "description": "",
-      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "published": "2026-12-08T11:43:29",
-      "description": "",
-      "image": "data/images/adde179170902dc61023f6715ddd7cd3.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "published": "2026-12-08T20:39:37",
-      "description": "",
-      "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
+      "image": "data/images/325126dc62301e86481519b67f23d3a7.png",
       "summary": "Summary unavailable."
     }
   ],
