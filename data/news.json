@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-08T20:13:42.131699",
+  "updated": "2026-12-09T04:23:24.811269",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "image": "data/images/10a685ca011d2179a4f205b2395386c5.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -39,16 +49,6 @@
       "published": "Fri, 04 Dec 2026 16:00:00 GMT",
       "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "image": "data/images/407836d53bd3fef38aec3269589ce708.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "image": "data/images/4b6ebcadeb3853a7dd3d48451642f212.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,58 +154,48 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "State of AI 2026 by OpenRouter",
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "published": "2026-12-08T19:57:30",
+      "description": "",
+      "image": "data/images/187404bd1568d5be46bcaadb99f2a35d.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "published": "2026-12-08T17:00:16",
       "description": "",
-      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png",
+      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Why I worry about superhuman AI persuasion",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-      "published": "2026-12-08T19:15:16",
-      "description": "",
-      "image": "https://substackcdn.com/image/fetch/$s_!WMrW!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F825cc8d2-b08a-4941-9a8d-48c73d56d5bd_1200x630.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "published": "2026-12-08T12:47:36",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/aac6f22c742e82faf72585337362537afc032d4ed2173b20005e27c16e17697e/riseandignite/minimail",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "published": "2026-12-07T23:34:06",
-      "description": "",
-      "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Local LLM Development is here?",
+      "title": "Local LLM development is here?",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "published": "2026-12-08T11:43:29",
       "description": "",
-      "image": "data/images/9c6c6b4652c86496cede2501872d435a.png",
+      "image": "data/images/adde179170902dc61023f6715ddd7cd3.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "published": "2026-12-08T20:39:37",
+      "description": "",
+      "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "speakers": [
       "Alex",
       "Jordan"
