@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:49:16.284015",
+  "updated": "2026-12-10T11:38:34.895231",
   "articles": [
     {
       "source": "RSS",
@@ -104,6 +104,16 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published": "Thu, 10 Dec 2026 09:18:08 GMT",
+      "description": "",
+      "image": "data/images/e8cd14a97ec3db9228579b2a2b55e5c5.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "published": "Wed, 09 Dec 2026 19:14:53 GMT",
@@ -142,23 +152,33 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "published": "2026-12-09T01:34:33",
       "description": "",
-      "image": "data/images/520217838bb0492423287aa7318a830d.png",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "published": "2026-12-09T21:16:45",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "published": "2026-12-10T02:39:35",
       "description": "",
-      "image": "data/images/175d6d4d4cb4ca6e0ac1ad49fdf6d1b6.png",
+      "image": "https://opengraph.githubassets.com/8392961c492814ba3552533d63eb3be304badec8f1b43e3b01d54b79c51e5ddc/facebookresearch/universal-brain",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "published": "2026-12-10T00:10:33",
+      "description": "",
+      "image": "data/images/c4cc7edb68e1fca4b6ca50399ddcf3c4.png",
       "summary": "Summary unavailable."
     },
     {
@@ -174,48 +194,38 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "published": "2026-12-09T18:43:50",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "published": "2026-12-09T21:16:45",
       "description": "",
-      "image": "https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&name=medium",
+      "image": "data/images/175d6d4d4cb4ca6e0ac1ad49fdf6d1b6.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
-      "published": "2026-12-09T13:21:22",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "published": "2026-12-10T04:24:35",
       "description": "",
-      "image": "data/images/96394f16ee08c03ef3a6d5a7e2c8cede.png",
+      "image": "data/images/4c65e5a15277ceb847aad3b3afa52fb5.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "published": "2026-12-08T19:57:30",
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "published": "2026-12-10T00:34:37",
       "description": "",
-      "image": "data/images/187404bd1568d5be46bcaadb99f2a35d.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
-      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "published": "2026-12-09T18:48:27",
-      "description": "",
-      "image": "data/images/325126dc62301e86481519b67f23d3a7.png",
+      "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "speakers": [
       "Alex",
       "Jordan"
