@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:53:34.511233",
+  "updated": "2026-12-12T19:01:31.789700",
   "articles": [
     {
       "source": "RSS",
@@ -154,61 +154,31 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "published": "2026-12-12T18:11:14",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/6b1e3364dee836ea6e9757e68ce490e7cb104fc108518ad32edd2b46f84c574f/openai/math",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "published": "2026-12-12T06:09:21",
+      "description": "",
+      "image": "data/images/cd956af511ee79f42db14fbaa266ff00.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "published": "2026-12-11T18:57:48",
       "description": "",
       "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "published": "2026-12-11T08:57:01",
-      "description": "",
-      "image": "https://openface.co/og-card.png?v=3",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "published": "2026-12-11T21:12:51",
-      "description": "",
-      "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "published": "2026-12-11T17:12:56",
-      "description": "",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "France's first electronic instrument library to open in Saint-Denis",
-      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
-      "published": "2026-12-08T10:53:37",
-      "description": "",
-      "image": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/2026-12/SaveClip.App_774075668_18080018348387767_2833292503656120098_n.jpg.webp?itok=HpEiOTZ61972101701",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "published": "2026-12-11T12:28:05",
-      "description": "",
-      "image": "data/images/0d944b3cf04dc2aab5a973a30217cf92.png",
       "summary": "Summary unavailable."
     }
   ],
