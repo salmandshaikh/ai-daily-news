@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-11T04:49:49.256803",
+  "updated": "2026-12-12T00:53:34.511233",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Introducing GPT\u20116.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "description": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
+      "image": "data/images/9337768c4f41bcbd88e5880b58bd443b.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "image": "data/images/51375c7959f0836106eeb88c6136c4b2.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -33,22 +53,12 @@
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "image": "data/images/0c2ef5e01aefe5c73ac988166c173196.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "image": "data/images/0274cfe238bcbb42f10ec5210c7f3dd3.png",
+      "source_name": "Google DeepMind News",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published": "Fri, 11 Dec 2026 14:59:34 +0000",
+      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "image": "data/images/9196868a7cff468e39de8b7c5dce29a2.png",
       "summary": "Summary unavailable."
     },
     {
@@ -93,12 +103,22 @@
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "published": "Tue, 01 Dec 2026 16:58:29 +0000",
-      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "image": "data/images/e1920d18e803ec929d4bb7fd35f001c8.png",
+      "source_name": "Hugging Face - Blog",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/6b88004294e288219f1ead83b6760ca5.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/068ccaee98df9451a4834921d1d5f676.png",
       "summary": "Summary unavailable."
     },
     {
@@ -132,90 +152,70 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-11T18:57:48",
       "description": "",
-      "image": "data/images/beed1bc59e05ede0b9ab84671d4a314d.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Accelerating Color\u2019s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "published": "2026-12-11T01:42:06",
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "published": "2026-12-11T08:57:01",
       "description": "",
-      "image": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
+      "image": "https://openface.co/og-card.png?v=3",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "published": "2026-12-11T02:39:54",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "published": "2026-12-11T21:12:51",
       "description": "",
-      "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
+      "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-      "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
-      "published": "2026-12-09T10:58:22",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "published": "2026-12-11T17:12:56",
       "description": "",
-      "image": "https://images.unsplash.com/photo-1758726535099-5b7ff51bcc55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDl8fGJvb2tzfGVufDB8fHx8MTc5NjgxMTczNHww&ixlib=rb-4.1.0&q=80&w=2000",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "published": "2026-12-11T00:31:36",
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "published": "2026-12-08T10:53:37",
       "description": "",
-      "image": "https://opengraph.githubassets.com/1fe2f1e63077fd9e32369fd51536449fa5f9f1fadcff3f5969f3483c87bdab85/BaaRai/ARTEX",
+      "image": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/2026-12/SaveClip.App_774075668_18080018348387767_2833292503656120098_n.jpg.webp?itok=HpEiOTZ61972101701",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "published": "2026-12-10T19:37:37",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "published": "2026-12-11T12:28:05",
       "description": "",
-      "image": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "A Show HN with 2 points and no comments got 60 cold emails",
-      "url": "https://eskibars.github.io/eskibars/HN-50694644/",
-      "published": "2026-12-11T01:00:30",
-      "description": "",
-      "image": "data/images/b24877032c62a35eac15a0413e4a264b.png",
+      "image": "data/images/0d944b3cf04dc2aab5a973a30217cf92.png",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "speakers": [
       "Alex",
       "Jordan"
