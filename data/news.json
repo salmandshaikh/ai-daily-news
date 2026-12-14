@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-14T02:42:23.443851",
+  "updated": "2026-12-14T20:06:53.077352",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "image": "data/images/203faf37891c02337d77255f4e016fa9.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "image": "data/images/ec453adccbe2c30fe8f005e29abbf41f.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -19,36 +49,6 @@
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
       "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "image": "data/images/51375c7959f0836106eeb88c6136c4b2.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "image": "data/images/e26c52cbf0df5a27ba45cee605a05186.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "image": "data/images/220218736f78adc86e2f45fa77993d75.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "published": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "description": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
-      "image": "data/images/5f452267ca1544e7b6137cf56085bf5d.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,61 +154,71 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Young viewers are rapidly losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "published": "2026-12-14T01:37:28",
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "published": "2026-12-14T17:25:06",
       "description": "",
-      "image": "https://cdn.kidscreen.com/wp/wp-content/uploads/2026/05/vitaly-gariev-ZFEs1Xhbhl4-unsplash1.jpg",
+      "image": "https://opengraph.githubassets.com/577f8c766d578226dd05e52701fdee0ff11a33a5dc694135cf69ae6a306b30b5/Gradiated/grad",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
-      "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
-      "published": "2026-12-14T01:18:15",
+      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+      "published": "2026-12-11T17:14:25",
       "description": "",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2025/07/HannahCairo-cr-ValeriePlesch-Social.jpg",
+      "image": "data/images/e657283826701055b834b8385a0d4b80.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "published": "2026-12-12T21:18:38",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "published": "2026-12-14T16:32:17",
       "description": "",
-      "image": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
+      "image": "https://osaidefense.org/og/campaigns/stop-the-trace-act.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "published": "2026-12-13T21:00:31",
+      "title": "WSJ: How AI is impacting Math 55 at Harvard",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "published": "2026-12-14T06:52:28",
       "description": "",
-      "image": "https://app.ashbyhq.com/api/images/org-theme-logo/435bca2f-31b4-401a-8f43-1d2f1f2f95f4/8ce49a52-60c8-41a1-9140-92b9fdf9e614/c67014ba-e124-404e-893b-7f049bc5e253.png",
+      "image": "data/images/dd53506903de2403fb66d8ff14658244.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "published": "2026-12-13T19:06:06",
+      "title": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "published": "2026-12-14T15:00:08",
       "description": "",
-      "image": "https://www.sid.ai/share.png",
+      "image": "data/images/401619015810bd7d83a46d5f0c6ccde0.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "published": "2026-12-13T14:26:20",
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "published": "2026-12-14T17:23:32",
       "description": "",
-      "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+      "image": "https://ngrok.com/blog-assets/images/2026-12-14-open-weight-models/social.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "published": "2026-12-14T14:00:42",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/e2cd21ca00e1549eb5c776c3825c8282bf016dae0d663081cbfc41292b805534/rafaelfranca/rails-formal",
       "summary": "Summary unavailable."
     }
   ],
