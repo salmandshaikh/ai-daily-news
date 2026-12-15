@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-14T20:06:53.077352",
+  "updated": "2026-12-15T17:07:33.635127",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "image": "data/images/3ddba9d384a173f55a766251eb8c7ce4.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -24,31 +34,21 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "image": "data/images/ec453adccbe2c30fe8f005e29abbf41f.png",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "image": "data/images/410010f429a5f02f188e780f0accaad1.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "Introducing GPT\u20116.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "description": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-      "image": "data/images/9337768c4f41bcbd88e5880b58bd443b.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "image": "data/images/51375c7959f0836106eeb88c6136c4b2.png",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "image": "data/images/0f48994403f2e576cc84330961d3e257.png",
       "summary": "Summary unavailable."
     },
     {
@@ -104,6 +104,36 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT",
+      "description": "",
+      "image": "data/images/037886bcc8d565849498d3cd31e97821.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT",
+      "description": "",
+      "image": "data/images/4ebcb2318d763a00b32d01187af7701e.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/dfc8ea04b53fe7fab4a9f7a7f488980b.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
@@ -122,110 +152,60 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "published": "Thu, 10 Dec 2026 19:15:09 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "published": "2026-12-15T00:41:50",
       "description": "",
-      "image": "data/images/ee7dd143cf0a975d880cdf7b55c5adfa.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "published": "Thu, 10 Dec 2026 15:05:52 GMT",
-      "description": "",
-      "image": "data/images/de5a5c2b752d1d24e4ec41d8e9d90c5a.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "published": "Thu, 10 Dec 2026 09:18:08 GMT",
-      "description": "",
-      "image": "data/images/e8cd14a97ec3db9228579b2a2b55e5c5.png",
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "published": "2026-12-14T17:25:06",
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "published": "2026-12-12T21:46:23",
       "description": "",
-      "image": "https://opengraph.githubassets.com/577f8c766d578226dd05e52701fdee0ff11a33a5dc694135cf69ae6a306b30b5/Gradiated/grad",
+      "image": "data/images/672fec23729421a92b75778c261bf1e2.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
-      "published": "2026-12-11T17:14:25",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "published": "2026-12-15T15:44:26",
       "description": "",
-      "image": "data/images/e657283826701055b834b8385a0d4b80.png",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "published": "2026-12-14T16:32:17",
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "published": "2026-12-15T11:12:29",
       "description": "",
-      "image": "https://osaidefense.org/og/campaigns/stop-the-trace-act.png",
+      "image": "data/images/63f2bb9bde095b1ed5ef8879e75cb397.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "WSJ: How AI is impacting Math 55 at Harvard",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "published": "2026-12-14T06:52:28",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "published": "2026-12-14T18:25:33",
       "description": "",
-      "image": "data/images/dd53506903de2403fb66d8ff14658244.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Force People to Form Models",
-      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
-      "published": "2026-12-14T15:00:08",
-      "description": "",
-      "image": "data/images/401619015810bd7d83a46d5f0c6ccde0.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "3M open-weight models, and what's inside one",
-      "url": "https://ngrok.com/blog/open-weight-models",
-      "published": "2026-12-14T17:23:32",
-      "description": "",
-      "image": "https://ngrok.com/blog-assets/images/2026-12-14-open-weight-models/social.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-      "url": "https://github.com/rafaelfranca/rails-formal",
-      "published": "2026-12-14T14:00:42",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/e2cd21ca00e1549eb5c776c3825c8282bf016dae0d663081cbfc41292b805534/rafaelfranca/rails-formal",
+      "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "speakers": [
       "Alex",
       "Jordan"
