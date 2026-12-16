@@ -1,14 +1,24 @@
 {
-  "updated": "2026-12-16T09:01:18.669735",
+  "updated": "2026-12-16T20:28:49.331487",
   "articles": [
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "image": "data/images/a0460a904e76eb42a237016036792729.png",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "image": "data/images/c05b2628999d9a30d227dee15c3cd82c.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "image": "data/images/cf13ada023020298c17e167e8be8e436.png",
       "summary": "Summary unavailable."
     },
     {
@@ -24,6 +34,16 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "image": "data/images/a0460a904e76eb42a237016036792729.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "published": "Tue, 15 Dec 2026 06:00:00 GMT",
@@ -33,22 +53,22 @@
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "description": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "source_name": "Google DeepMind News",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published": "Wed, 16 Dec 2026 20:03:38 +0000",
+      "description": "",
+      "image": "data/images/22d6396b81849c2fb0d5e0ac5eeb678e.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "source_name": "Google DeepMind News",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published": "Wed, 16 Dec 2026 16:00:35 +0000",
+      "description": "",
+      "image": "data/images/27eb9d635ced00e6697a05ee64b6f3b1.png",
       "summary": "Summary unavailable."
     },
     {
@@ -83,22 +103,22 @@
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "published": "Fri, 11 Dec 2026 14:59:34 +0000",
-      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "image": "data/images/9196868a7cff468e39de8b7c5dce29a2.png",
+      "source_name": "Hugging Face - Blog",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published": "Wed, 16 Dec 2026 12:20:44 GMT",
+      "description": "",
+      "image": "data/images/f1f5053ef412d0d6893b6d9b407cbbf6.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "published": "Thu, 10 Dec 2026 17:06:40 +0000",
+      "source_name": "Hugging Face - Blog",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
       "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "image": "data/images/c9820efb52457750f9a4e14ba266129a.png",
       "summary": "Summary unavailable."
     },
     {
@@ -132,23 +152,83 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "published": "2026-12-16T16:23:17",
       "description": "",
-      "image": "data/images/6bfa4cc9858c9b01b73e169ce62f1562.png",
+      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "published": "2026-12-16T15:19:06",
       "description": "",
-      "image": "data/images/dfc8ea04b53fe7fab4a9f7a7f488980b.png",
+      "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "published": "2026-12-16T16:22:03",
+      "description": "",
+      "image": "data/images/17cea643bb6a04e3777fca4e47df83b8.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "published": "2026-12-14T21:31:35",
+      "description": "",
+      "image": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "published": "2026-12-16T17:40:07",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/7e2461892342239d82fe92600f668beb5e06e1db575dbc7dc4aab35b0c2c2df7/kaicianflone/LoomNano",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "published": "2026-12-16T15:54:59",
+      "description": "",
+      "image": "data/images/d8e69b3e1432b039cba46f55a7c94ac1.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "published": "2026-12-16T16:53:55",
+      "description": "",
+      "image": "https://www.requesty.ai/opengraph-image.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "published": "2026-12-16T16:24:50",
+      "description": "",
+      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-16-image-10.jpg",
       "summary": "Summary unavailable."
     },
     {
@@ -159,66 +239,6 @@
       "published": "2026-12-16T03:26:39",
       "description": "",
       "image": "data/images/6e410dfdbf8c0d258cba0eb17bb48aba.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "published": "2026-12-16T01:42:12",
-      "description": "",
-      "image": "data/images/41a780f6cbfc4d41a0d2f14d633798d6.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
-      "url": "https://github.com/yazinsai/localgpt",
-      "published": "2026-12-16T04:35:52",
-      "description": "",
-      "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "published": "2026-12-15T14:53:47",
-      "description": "",
-      "image": "https://go.dev/doc/gopher/runningsquare.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "published": "2026-12-15T21:57:34",
-      "description": "",
-      "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "published": "2026-12-15T16:19:24",
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "published": "2026-12-16T01:02:34",
-      "description": "",
-      "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
       "summary": "Summary unavailable."
     }
   ],
