@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-15T17:07:33.635127",
+  "updated": "2026-12-16T09:01:18.669735",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "image": "data/images/a0460a904e76eb42a237016036792729.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "image": "data/images/e28a81bd0c73640a9e05e550224f5c72.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -9,6 +29,16 @@
       "published": "Tue, 15 Dec 2026 06:00:00 GMT",
       "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "image": "data/images/3ddba9d384a173f55a766251eb8c7ce4.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "description": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
       "summary": "Summary unavailable."
     },
     {
@@ -23,32 +53,32 @@
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "image": "data/images/203faf37891c02337d77255f4e016fa9.png",
+      "source_name": "Google DeepMind News",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published": "Tue, 15 Dec 2026 18:01:30 +0000",
+      "description": "",
+      "image": "data/images/b7c3b5687cf57493f6255e9597917b54.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "published": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "image": "data/images/410010f429a5f02f188e780f0accaad1.png",
+      "source_name": "Google DeepMind News",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published": "Tue, 15 Dec 2026 17:53:30 +0000",
+      "description": "",
+      "image": "data/images/38e0eced5173d15d0be737fc268b6443.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "image": "data/images/0f48994403f2e576cc84330961d3e257.png",
+      "source_name": "Google DeepMind News",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published": "Tue, 15 Dec 2026 09:55:26 +0000",
+      "description": "",
+      "image": "data/images/ebeafa9e666889c822584d87fa500efe.png",
       "summary": "Summary unavailable."
     },
     {
@@ -73,32 +103,12 @@
     },
     {
       "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published": "Thu, 10 Dec 2026 13:59:25 +0000",
-      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "image": "data/images/ee14407895f6a4c10bc6f0b15372980d.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "published": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "source_name": "Hugging Face - Blog",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published": "Tue, 15 Dec 2026 18:00:53 GMT",
       "description": "",
-      "image": "data/images/adf313b29c99630ccc58eb8d60e08cab.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "published": "Tue, 01 Dec 2026 17:01:46 +0000",
-      "description": "",
-      "image": "data/images/d9ed7a6fe214b5c319f086882389f490.png",
+      "image": "data/images/63d45b3ace7cae3663c71ff84a9dcf85.png",
       "summary": "Summary unavailable."
     },
     {
@@ -124,6 +134,16 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/6bfa4cc9858c9b01b73e169ce62f1562.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "url": "https://huggingface.co/blog/phonon-small",
       "published": "Tue, 15 Dec 2026 00:00:00 GMT",
@@ -132,80 +152,80 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "published": "2026-12-16T03:26:39",
       "description": "",
-      "image": "data/images/6b88004294e288219f1ead83b6760ca5.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "description": "",
-      "image": "data/images/068ccaee98df9451a4834921d1d5f676.png",
+      "image": "data/images/6e410dfdbf8c0d258cba0eb17bb48aba.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "published": "2026-12-15T00:41:50",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "published": "2026-12-16T01:42:12",
       "description": "",
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "image": "data/images/41a780f6cbfc4d41a0d2f14d633798d6.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "published": "2026-12-12T21:46:23",
+      "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "published": "2026-12-16T04:35:52",
       "description": "",
-      "image": "data/images/672fec23729421a92b75778c261bf1e2.png",
+      "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "published": "2026-12-15T15:44:26",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "published": "2026-12-15T14:53:47",
       "description": "",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-      "published": "2026-12-15T11:12:29",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "published": "2026-12-15T21:57:34",
       "description": "",
-      "image": "data/images/63f2bb9bde095b1ed5ef8879e75cb397.png",
+      "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "published": "2026-12-14T18:25:33",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "published": "2026-12-15T16:19:24",
       "description": "",
-      "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "published": "2026-12-16T01:02:34",
+      "description": "",
+      "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "speakers": [
       "Alex",
       "Jordan"
