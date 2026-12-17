@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-17T03:36:32.196255",
+  "updated": "2026-12-17T10:39:26.113667",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "PerfectTed is making AI everyone\u2019s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "image": "data/images/6c2587d1b453cba1e4398cb7e230e6d0.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -24,16 +34,6 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "image": "data/images/e28a81bd0c73640a9e05e550224f5c72.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT",
@@ -44,11 +44,11 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "image": "data/images/3ddba9d384a173f55a766251eb8c7ce4.png",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "image": "data/images/e28a81bd0c73640a9e05e550224f5c72.png",
       "summary": "Summary unavailable."
     },
     {
@@ -184,31 +184,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Rilke in Spain and the Spirit World",
-      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-      "published": "2026-12-14T04:59:19",
-      "description": "",
-      "image": "https://pdr-assets.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
       "published": "2026-12-16T16:22:03",
       "description": "",
       "image": "data/images/17cea643bb6a04e3777fca4e47df83b8.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-      "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-      "published": "2026-12-14T21:31:35",
-      "description": "",
-      "image": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg",
       "summary": "Summary unavailable."
     }
   ],
