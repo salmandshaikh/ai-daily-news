@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-17T10:39:26.113667",
+  "updated": "2026-12-17T17:35:56.215911",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "image": "data/images/dadf49eb5dda50e97936b92104da99d4.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -39,16 +49,6 @@
       "published": "Tue, 15 Dec 2026 18:00:00 GMT",
       "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "image": "data/images/a0460a904e76eb42a237016036792729.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "image": "data/images/e28a81bd0c73640a9e05e550224f5c72.png",
       "summary": "Summary unavailable."
     },
     {
@@ -104,6 +104,26 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/e29e9d7dac6e885f57327327f433d1c4.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/1e154b7889ee34bce9d01878e84b6179.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Hugging Face Memo Series",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "published": "Wed, 16 Dec 2026 12:20:44 GMT",
@@ -132,63 +152,23 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "published": "Tue, 15 Dec 2026 15:47:52 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "The campaign to push Northstar web browser into Linux distributions",
+      "url": "https://lwn.net/Articles/1102738/",
+      "published": "2026-12-17T14:06:34",
       "description": "",
-      "image": "data/images/037886bcc8d565849498d3cd31e97821.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "published": "Tue, 15 Dec 2026 15:13:08 GMT",
-      "description": "",
-      "image": "data/images/4ebcb2318d763a00b32d01187af7701e.png",
+      "image": "data/images/74edafb1f6a4e043effe51f0957d729e.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "published": "2026-12-16T23:02:25",
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "published": "2026-12-17T15:30:01",
       "description": "",
-      "image": "https://wisdomtable.ai/og-image-v2.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "published": "2026-12-16T16:23:17",
-      "description": "",
-      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "published": "2026-12-16T15:19:06",
-      "description": "",
-      "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "published": "2026-12-16T16:22:03",
-      "description": "",
-      "image": "data/images/17cea643bb6a04e3777fca4e47df83b8.png",
+      "image": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
       "summary": "Summary unavailable."
     }
   ],
