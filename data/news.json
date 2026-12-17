@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:28:49.331487",
+  "updated": "2026-12-17T03:36:32.196255",
   "articles": [
     {
       "source": "RSS",
@@ -154,6 +154,16 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "published": "2026-12-16T23:02:25",
+      "description": "",
+      "image": "https://wisdomtable.ai/og-image-v2.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "published": "2026-12-16T16:23:17",
@@ -169,6 +179,16 @@
       "published": "2026-12-16T15:19:06",
       "description": "",
       "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Rilke in Spain and the Spirit World",
+      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+      "published": "2026-12-14T04:59:19",
+      "description": "",
+      "image": "https://pdr-assets.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
       "summary": "Summary unavailable."
     },
     {
@@ -190,62 +210,12 @@
       "description": "",
       "image": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg",
       "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "published": "2026-12-16T17:40:07",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/7e2461892342239d82fe92600f668beb5e06e1db575dbc7dc4aab35b0c2c2df7/kaicianflone/LoomNano",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "published": "2026-12-16T15:54:59",
-      "description": "",
-      "image": "data/images/d8e69b3e1432b039cba46f55a7c94ac1.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "published": "2026-12-16T16:53:55",
-      "description": "",
-      "image": "https://www.requesty.ai/opengraph-image.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "published": "2026-12-16T16:24:50",
-      "description": "",
-      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-16-image-10.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published": "2026-12-16T03:26:39",
-      "description": "",
-      "image": "data/images/6e410dfdbf8c0d258cba0eb17bb48aba.png",
-      "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "speakers": [
       "Alex",
       "Jordan"
