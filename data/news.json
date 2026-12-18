@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-18T16:59:10.958677",
+  "updated": "2026-12-18T23:12:30.723784",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "image": "data/images/0f2ad0f420a8dac010efe1bdf8d0e244.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "image": "data/images/74458204496b7654d0a552789bb2c87f.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -14,41 +34,21 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "published": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "image": "data/images/dadf49eb5dda50e97936b92104da99d4.png",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "image": "data/images/f5f66276cac390419ce4ba237d3ac2f4.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "PerfectTed is making AI everyone\u2019s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "image": "data/images/6c2587d1b453cba1e4398cb7e230e6d0.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "image": "data/images/c05b2628999d9a30d227dee15c3cd82c.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "image": "data/images/cf13ada023020298c17e167e8be8e436.png",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "image": "data/images/a376579f3d74872f28c9250ed6861808.png",
       "summary": "Summary unavailable."
     },
     {
@@ -174,31 +174,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "published": "2026-12-18T13:52:56",
+      "title": "M 7.1 \u2013 East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "published": "2026-12-18T18:48:12",
       "description": "",
-      "image": "https://global.discourse-cdn.com/wolfram/original/3X/8/7/87f39347e2c2ff50344c5be3aa1163f0a76e2a2d.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "published": "2026-12-18T05:30:04",
-      "description": "",
-      "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "published": "2026-12-17T06:42:36",
-      "description": "",
-      "image": "data/images/fc5acfd2993b8dc2a224f2283543bf1b.png",
+      "image": "data/images/849bccf8ad1dce9ecfb26fe2134124a5.png",
       "summary": "Summary unavailable."
     }
   ],
