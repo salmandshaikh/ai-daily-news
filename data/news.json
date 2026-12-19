@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:12:30.723784",
+  "updated": "2026-12-19T02:47:04.232831",
   "articles": [
     {
       "source": "RSS",
@@ -34,21 +34,21 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "image": "data/images/f5f66276cac390419ce4ba237d3ac2f4.png",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "image": "data/images/5b8c27894cec9460d2dc46fcd18f1c13.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "image": "data/images/a376579f3d74872f28c9250ed6861808.png",
+      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "image": "data/images/c8d4c3ec210ca74274c9ad083906b9cd.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,6 +154,16 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-19T01:45:19",
+      "description": "",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "GPT\u2011Live\u20111.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "published": "2026-12-18T16:04:39",
@@ -170,22 +180,12 @@
       "description": "",
       "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
       "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "M 7.1 \u2013 East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "published": "2026-12-18T18:48:12",
-      "description": "",
-      "image": "data/images/849bccf8ad1dce9ecfb26fe2134124a5.png",
-      "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "speakers": [
       "Alex",
       "Jordan"
