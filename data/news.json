@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:30:04.064946",
+  "updated": "2026-12-22T04:27:57.373020",
   "articles": [
     {
       "source": "RSS",
@@ -34,21 +34,21 @@
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "image": "data/images/0f2ad0f420a8dac010efe1bdf8d0e244.png",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "image": "data/images/697a3ca239813d434eb83caf4ab2aac0.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "image": "data/images/74458204496b7654d0a552789bb2c87f.png",
+      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "description": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "image": "data/images/343569528e7fe4b6da23c86dbf4ae6b1.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,11 +154,71 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum \u2013 Frontier Model Forum",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "published": "2026-12-21T19:52:37",
+      "description": "",
+      "image": "https://commontraces.org/static/card.png?v=2514df2576",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "published": "2026-12-21T23:42:42",
+      "description": "",
+      "image": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "url": "https://github.com/vjeux/slean",
+      "published": "2026-12-20T22:13:35",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/0bb2a443ccdd2bcd3f46997d36be5908eac1c6b2a9579abf6e4238fdcc1f3f02/vjeux/slean",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "published": "2026-12-21T23:59:00",
+      "description": "",
+      "image": "data/images/3b8eed88d181e6bcf6a2528d8b9bfb18.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "published": "2026-12-21T13:58:01",
+      "description": "",
+      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "published": "2026-12-21T19:10:16",
       "description": "",
       "image": "https://www.frontiermodelforum.org/uploads/2023/10/image.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "published": "2026-12-21T22:56:11",
+      "description": "",
+      "image": "data/images/1a494266537e2cab349ac765ab5987f4.png",
       "summary": "Summary unavailable."
     },
     {
@@ -180,62 +240,12 @@
       "description": "",
       "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
       "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
-      "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
-      "published": "2026-12-19T06:11:28",
-      "description": "",
-      "image": "http://static1.squarespace.com/static/55ac34e4e4b0170ef54be632/55ac3907e4b03d1c8c9deff1/6b2185ec2ca8f41c11237e52/1797359168485/PREN_E119_Lake-Bled_2b.jpg?format=1500w",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "published": "2026-12-21T13:58:01",
-      "description": "",
-      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "I am not afraid for the future of mathematics",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "published": "2026-12-21T12:25:03",
-      "description": "",
-      "image": "data/images/5831196e35e252dc7cd2b750c4280f74.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "url": "https://goodrag.design/",
-      "published": "2026-12-19T00:03:29",
-      "description": "",
-      "image": "https://goodrag.design/img/og.png?v=1",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "published": "2026-12-20T23:00:07",
-      "description": "",
-      "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
-      "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "speakers": [
       "Alex",
       "Jordan"
