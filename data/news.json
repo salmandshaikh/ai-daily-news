@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-22T15:21:52.728374",
+  "updated": "2026-12-22T21:08:02.468505",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "An update on OpenAI\u2019s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "image": "data/images/833ea805fb8d5cb4830f0664b68f1a62.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -29,26 +49,6 @@
       "published": "Mon, 21 Dec 2026 06:00:00 GMT",
       "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "image": "data/images/3d7379970a58973cf33895cc93fbac2c.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "image": "data/images/697a3ca239813d434eb83caf4ab2aac0.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,41 +154,31 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "published": "2026-12-21T19:52:37",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published": "2026-12-22T15:58:09",
       "description": "",
-      "image": "https://commontraces.org/static/card.png?v=2514df2576",
+      "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "26,435 numbers: how small a neural TTS can get",
-      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
-      "published": "2026-12-20T22:49:13",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "published": "2026-12-22T20:30:35",
       "description": "",
-      "image": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/og-1200x630.jpg",
+      "image": "https://image-generator.buttondown.email/api/emphasize-subject?subject=My%20challenge%20to%20everyone%20making%20TLA%2B%20model%20checkers&author=Computer%20Things&date=2026-12-22&img=",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "A Language Model Built by Hand",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "published": "2026-12-22T11:50:33",
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "published": "2026-12-22T16:53:20",
       "description": "",
-      "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Apple Container (2025)",
-      "url": "https://github.com/apple/container",
-      "published": "2026-12-21T23:42:42",
-      "description": "",
-      "image": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
+      "image": "https://gradiated.com/og/library--train-your-own-decision-model.jpg",
       "summary": "Summary unavailable."
     }
   ],
