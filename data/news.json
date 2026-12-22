@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-22T04:27:57.373020",
+  "updated": "2026-12-22T15:21:52.728374",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "image": "data/images/302b118c7abec30bab2379ebef7e61da.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -43,12 +53,12 @@
     },
     {
       "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "description": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "image": "data/images/343569528e7fe4b6da23c86dbf4ae6b1.png",
+      "source_name": "Google DeepMind News",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "description": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
+      "image": "data/images/8bb016158c3d63db46a6e44077593e6d.png",
       "summary": "Summary unavailable."
     },
     {
@@ -89,16 +99,6 @@
       "published": "Tue, 15 Dec 2026 17:53:30 +0000",
       "description": "",
       "image": "data/images/38e0eced5173d15d0be737fc268b6443.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "published": "Tue, 15 Dec 2026 09:55:26 +0000",
-      "description": "",
-      "image": "data/images/ebeafa9e666889c822584d87fa500efe.png",
       "summary": "Summary unavailable."
     },
     {
@@ -164,81 +164,31 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "26,435 numbers: how small a neural TTS can get",
+      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+      "published": "2026-12-20T22:49:13",
+      "description": "",
+      "image": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/og-1200x630.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "published": "2026-12-22T11:50:33",
+      "description": "",
+      "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Apple Container (2025)",
       "url": "https://github.com/apple/container",
       "published": "2026-12-21T23:42:42",
       "description": "",
       "image": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-      "url": "https://github.com/vjeux/slean",
-      "published": "2026-12-20T22:13:35",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/0bb2a443ccdd2bcd3f46997d36be5908eac1c6b2a9579abf6e4238fdcc1f3f02/vjeux/slean",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "published": "2026-12-21T23:59:00",
-      "description": "",
-      "image": "data/images/3b8eed88d181e6bcf6a2528d8b9bfb18.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "published": "2026-12-21T13:58:01",
-      "description": "",
-      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "published": "2026-12-21T19:10:16",
-      "description": "",
-      "image": "https://www.frontiermodelforum.org/uploads/2023/10/image.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "published": "2026-12-21T22:56:11",
-      "description": "",
-      "image": "data/images/1a494266537e2cab349ac765ab5987f4.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "published": "2026-12-21T13:56:21",
-      "description": "",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "published": "2026-12-21T12:54:46",
-      "description": "",
-      "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
       "summary": "Summary unavailable."
     }
   ],
