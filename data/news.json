@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-23T11:00:37.661386",
+  "updated": "2026-12-23T18:17:06.552014",
   "articles": [
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "image": "data/images/4a80bccbd08955e26f4de14a27afc463.png",
+      "summary": "Summary unavailable."
+    },
     {
       "source": "RSS",
       "source_name": "OpenAI News",
@@ -39,16 +49,6 @@
       "published": "Mon, 21 Dec 2026 14:00:00 GMT",
       "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "image": "data/images/9a9a152ac2147e1ad9a7c0a8a4596e3b.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "image": "data/images/3d7379970a58973cf33895cc93fbac2c.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,21 +154,51 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Targeted model compression leads to compute multipliers",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "published": "2026-12-23T06:36:28",
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "published": "2026-12-23T13:43:24",
       "description": "",
-      "image": "https://www.doubleai.com/api/media/file/compression-mechanistic-intervention-doubleai.png",
+      "image": "https://opengraph.githubassets.com/b120fb25b63d5937d599dbda56c90e5ba5dd385d5a457a47988f62df1c07a14f/erfanzar/inferrax",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "published": "2026-12-22T15:58:09",
+      "title": "Inference Engineering for Decision Models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "published": "2026-12-23T17:15:15",
       "description": "",
-      "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "image": "https://www.datocms-assets.com/104802/1798044509-title-with-art-blog-1600x840-1.png?auto=format&w=1600",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "published": "2026-12-23T13:19:20",
+      "description": "",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "published": "2026-12-23T14:00:19",
+      "description": "",
+      "image": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "published": "2026-12-23T17:46:50",
+      "description": "",
+      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
       "summary": "Summary unavailable."
     }
   ],
