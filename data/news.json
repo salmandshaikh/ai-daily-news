@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:08:02.468505",
+  "updated": "2026-12-23T03:44:21.144582",
   "articles": [
     {
       "source": "RSS",
@@ -164,28 +164,28 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "published": "2026-12-22T22:40:46",
+      "description": "",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "My challenge to everyone making TLA+ model checkers",
       "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
       "published": "2026-12-22T20:30:35",
       "description": "",
       "image": "https://image-generator.buttondown.email/api/emphasize-subject?subject=My%20challenge%20to%20everyone%20making%20TLA%2B%20model%20checkers&author=Computer%20Things&date=2026-12-22&img=",
       "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "You probably want to train your own decision model",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "published": "2026-12-22T16:53:20",
-      "description": "",
-      "image": "https://gradiated.com/og/library--train-your-own-decision-model.jpg",
-      "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "speakers": [
       "Alex",
       "Jordan"
