@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:46:59.654512",
+  "updated": "2026-12-24T11:00:08.233352",
   "articles": [
     {
       "source": "RSS",
@@ -154,6 +154,16 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "published": "2026-12-22T19:03:56",
+      "description": "",
+      "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "published": "2026-12-23T23:53:32",
@@ -184,21 +194,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "published": "2026-12-23T23:06:06",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "published": "2026-12-24T05:23:39",
       "description": "",
-      "image": "https://runbeyondreality.com/og.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Deterministic GPU training and inference with integers instead of floats",
-      "url": "https://github.com/dj-haley/nocklayer",
-      "published": "2026-12-22T15:01:42",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/42d8cbd3f093c5739487d5cd80f242a57012b6cdbd186f05a693355ee02f1acd/dj-haley/nocklayer",
+      "image": "data/images/e29ff6a8a3dd4d2ed5a18159e0105f95.png",
       "summary": "Summary unavailable."
     }
   ],
