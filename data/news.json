@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:54:16.246020",
+  "updated": "2026-12-24T03:46:59.654512",
   "articles": [
     {
       "source": "RSS",
@@ -9,6 +9,16 @@
       "published": "Wed, 23 Dec 2026 00:00:00 GMT",
       "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "image": "data/images/4a80bccbd08955e26f4de14a27afc463.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "OpenAI News",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "image": "data/images/2b7f042ff52fd19fe0bb470dddc99ca2.png",
       "summary": "Summary unavailable."
     },
     {
@@ -39,16 +49,6 @@
       "published": "Tue, 22 Dec 2026 00:00:00 GMT",
       "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "image": "data/images/302b118c7abec30bab2379ebef7e61da.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "OpenAI News",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "image": "data/images/9a9a152ac2147e1ad9a7c0a8a4596e3b.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,6 +154,16 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "published": "2026-12-23T23:53:32",
+      "description": "",
+      "image": "data/images/687aaf7b5b3a9ee04197411afa6ba632.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "published": "2026-12-23T17:46:50",
@@ -174,16 +184,6 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "published": "2026-12-23T13:43:24",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/298cf55128dd97e38e1ecf0e2c21ac49463cb192db750380cc13bbc3a29d963a/erfanzar/inferrax",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
       "title": "Ono-Sendai Model 7",
       "url": "https://runbeyondreality.com/",
       "published": "2026-12-23T23:06:06",
@@ -194,28 +194,18 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "published": "2026-12-23T17:15:15",
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "published": "2026-12-22T15:01:42",
       "description": "",
-      "image": "https://www.datocms-assets.com/104802/1798044509-title-with-art-blog-1600x840-1.png?auto=format&w=1600",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "published": "2026-12-23T14:00:19",
-      "description": "",
-      "image": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313",
+      "image": "https://opengraph.githubassets.com/42d8cbd3f093c5739487d5cd80f242a57012b6cdbd186f05a693355ee02f1acd/dj-haley/nocklayer",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "speakers": [
       "Alex",
       "Jordan"
