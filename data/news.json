@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:29:28.474931",
+  "updated": "2026-12-26T10:41:31.641704",
   "articles": [
     {
       "source": "RSS",
@@ -154,11 +154,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "published": "2026-12-25T23:17:07",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "published": "2026-12-26T06:21:09",
       "description": "",
-      "image": "data/images/a31353decc10a94eabb7cd51ffce06d5.png",
+      "image": "data/images/0560e7b118e3ab200fc3758393ff9e90.png",
       "summary": "Summary unavailable."
     },
     {
@@ -174,16 +174,6 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "published": "2026-12-25T20:26:59",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/9c79156c8735940ce38a958147a4a4ec85e60d80823617d5227c3a66de9a80c3/daedlock/hyperbox",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
       "published": "2026-12-25T13:35:44",
@@ -194,41 +184,41 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "published": "2026-12-25T20:26:59",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/b3806e28869534fe19e0acf53cd89bd871d34128423b0de5d3e90210746ebb19/daedlock/hyperbox",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "published": "2026-12-23T19:17:45",
+      "description": "",
+      "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "published": "2026-12-25T23:17:07",
+      "description": "",
+      "image": "data/images/a31353decc10a94eabb7cd51ffce06d5.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "published": "2026-12-25T19:58:31",
       "description": "",
       "image": "data/images/da52f67b448af5f45acbb4f54214bc73.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "published": "2026-12-26T00:19:57",
-      "description": "",
-      "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published": "2026-12-25T17:35:19",
-      "description": "",
-      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "published": "2026-12-25T17:48:18",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/f148017f3e853c84e306f94b661d1be22bc1f96eea1360feecd514d5db92f4d8/italianconcerto/roguelm",
       "summary": "Summary unavailable."
     }
   ],
