@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:37:12.434475",
+  "updated": "2026-12-26T03:29:28.474931",
   "articles": [
     {
       "source": "RSS",
@@ -154,6 +154,16 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "published": "2026-12-25T23:17:07",
+      "description": "",
+      "image": "data/images/a31353decc10a94eabb7cd51ffce06d5.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "published": "2026-12-25T18:32:19",
@@ -168,7 +178,7 @@
       "url": "https://github.com/daedlock/hyperbox",
       "published": "2026-12-25T20:26:59",
       "description": "",
-      "image": "https://opengraph.githubassets.com/96649801ae89b752303a1a1e3886f65462506697db9a4cf0dabb2e55ca425395/daedlock/hyperbox",
+      "image": "https://opengraph.githubassets.com/9c79156c8735940ce38a958147a4a4ec85e60d80823617d5227c3a66de9a80c3/daedlock/hyperbox",
       "summary": "Summary unavailable."
     },
     {
@@ -184,21 +194,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "published": "2026-12-25T17:48:18",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/3b483666044ba39fc44c8dc3d4c86641207336022a03e0a62cfcb35e64b9f73a/italianconcerto/roguelm",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "published": "2026-12-25T19:58:31",
       "description": "",
       "image": "data/images/da52f67b448af5f45acbb4f54214bc73.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "published": "2026-12-26T00:19:57",
+      "description": "",
+      "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
       "summary": "Summary unavailable."
     },
     {
@@ -210,12 +220,22 @@
       "description": "",
       "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
       "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "published": "2026-12-25T17:48:18",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/f148017f3e853c84e306f94b661d1be22bc1f96eea1360feecd514d5db92f4d8/italianconcerto/roguelm",
+      "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "speakers": [
       "Alex",
       "Jordan"
