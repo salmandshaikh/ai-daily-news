@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:57:37.534229",
+  "updated": "2026-12-27T10:46:37.678836",
   "articles": [
     {
       "source": "RSS",
@@ -164,11 +164,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Nvidia GPUs and foundation models are obsolete",
-      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-      "published": "2026-12-27T02:36:47",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "published": "2026-12-27T09:16:39",
       "description": "",
-      "image": "data/images/d4966163d9165b17c16512e0e0194ae7.png",
+      "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "published": "2026-12-27T04:46:00",
+      "description": "",
+      "image": "data/images/52f4921ecc2837ba5baf04312b03b161.png",
       "summary": "Summary unavailable."
     },
     {
@@ -184,31 +194,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "published": "2026-12-27T04:16:32",
+      "description": "",
+      "image": "https://osaidefense.org/og/home.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "published": "2026-12-26T17:35:31",
       "description": "",
       "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "published": "2026-12-26T06:21:09",
-      "description": "",
-      "image": "data/images/0560e7b118e3ab200fc3758393ff9e90.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "published": "2026-12-25T19:23:56",
-      "description": "",
-      "image": "data/images/25200bec977e07230c4161c9ea260341.png",
       "summary": "Summary unavailable."
     }
   ],
