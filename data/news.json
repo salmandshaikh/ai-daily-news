@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:10:15.974767",
+  "updated": "2026-12-27T02:57:37.534229",
   "articles": [
     {
       "source": "RSS",
@@ -164,11 +164,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "published": "2026-12-26T17:35:31",
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "published": "2026-12-27T02:36:47",
       "description": "",
-      "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+      "image": "data/images/d4966163d9165b17c16512e0e0194ae7.png",
       "summary": "Summary unavailable."
     },
     {
@@ -184,11 +184,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "published": "2026-12-25T19:23:56",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "published": "2026-12-26T17:35:31",
       "description": "",
-      "image": "data/images/25200bec977e07230c4161c9ea260341.png",
+      "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
       "summary": "Summary unavailable."
     },
     {
@@ -204,18 +204,18 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: WholeChip \u2013 Swift Metal 4.1 FP8 training (2.1\u20132.4\u00d7 MLX) & M6 probes",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "published": "2026-12-26T21:03:07",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "published": "2026-12-25T19:23:56",
       "description": "",
-      "image": "https://opengraph.githubassets.com/cbde3d9477e0afa6be14e082715952ee467adcf769268f4c90b6c5acd027a3d1/RavenscarAI/WholeChip",
+      "image": "data/images/25200bec977e07230c4161c9ea260341.png",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "speakers": [
       "Alex",
       "Jordan"
