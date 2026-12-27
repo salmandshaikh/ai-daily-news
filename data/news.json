@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:46:37.678836",
+  "updated": "2026-12-27T17:32:43.665000",
   "articles": [
     {
       "source": "RSS",
@@ -54,6 +54,16 @@
     {
       "source": "RSS",
       "source_name": "Google DeepMind News",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published": "Sun, 27 Dec 2026 14:50:31 +0000",
+      "description": "",
+      "image": "data/images/c341eecc79c6f213c6f5394c684141f9.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Google DeepMind News",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "published": "Tue, 22 Dec 2026 14:02:46 +0000",
@@ -89,16 +99,6 @@
       "published": "Tue, 15 Dec 2026 18:01:30 +0000",
       "description": "",
       "image": "data/images/b7c3b5687cf57493f6255e9597917b54.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "RSS",
-      "source_name": "Google DeepMind News",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "published": "Tue, 15 Dec 2026 17:53:30 +0000",
-      "description": "",
-      "image": "data/images/38e0eced5173d15d0be737fc268b6443.png",
       "summary": "Summary unavailable."
     },
     {
@@ -154,11 +154,31 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "published": "2026-12-26T16:19:19",
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published": "2026-12-27T13:29:24",
       "description": "",
-      "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "published": "2026-12-27T15:05:27",
+      "description": "",
+      "image": "data/images/7ecc271db4feea0fe719f144493f76db.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "published": "2026-12-24T12:27:54",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/19bfcc2f0c6c49d9cf8fc0940fa05e2297b618ee56bf8d4c3f57f95a78ed2a04/LewisOrton/tailremote",
       "summary": "Summary unavailable."
     },
     {
@@ -184,31 +204,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "published": "2026-12-26T06:07:48",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-26T16:19:19",
       "description": "",
-      "image": "https://archaeologymag.com/wp-content/uploads/pebble-mosaic-school-mieza-1.webp",
+      "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "OSAI Defense",
-      "url": "https://osaidefense.org/",
-      "published": "2026-12-27T04:16:32",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "published": "2026-12-26T16:54:35",
       "description": "",
-      "image": "https://osaidefense.org/og/home.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "published": "2026-12-26T17:35:31",
-      "description": "",
-      "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+      "image": "data/images/8c8e32d113e38a22435ff492f0c41a4f.png",
       "summary": "Summary unavailable."
     }
   ],
