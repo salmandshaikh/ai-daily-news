@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:22:00.963289",
+  "updated": "2026-12-28T03:30:23.993495",
   "articles": [
     {
       "source": "RSS",
@@ -154,6 +154,26 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "published": "2026-12-28T00:19:36",
+      "description": "",
+      "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "published": "2026-12-28T00:21:13",
+      "description": "",
+      "image": "data/images/13d71e6960b163deb4293f655d9bc016.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "published": "2026-12-27T13:29:24",
@@ -174,11 +194,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "published": "2026-12-27T21:24:28",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "published": "2026-12-26T14:08:57",
       "description": "",
-      "image": "https://www.apollo.com/content/dam/apolloaem/apollo-default-page-share-image/apollo-og-image.png",
+      "image": "https://spectrum.ieee.org/media-library/image.png?id=65476058&width=1200&height=600&coordinates=0%2C833%2C0%2C833",
       "summary": "Summary unavailable."
     },
     {
@@ -198,34 +218,14 @@
       "url": "https://github.com/LewisOrton/tailremote",
       "published": "2026-12-24T12:27:54",
       "description": "",
-      "image": "https://opengraph.githubassets.com/e8004ffe615902c7ea1aa25d49bf19589cd8c9e767162a21733bbd79ae292524/LewisOrton/tailremote",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "My framework for AI-free game dev",
-      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-      "published": "2026-12-27T22:34:42",
-      "description": "",
-      "image": "https://www.joelotter.com/img/2026/12/carbon.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "published": "2026-12-27T09:16:39",
-      "description": "",
-      "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+      "image": "https://opengraph.githubassets.com/0d3b99608bddacd0d0e9a878978339f259ecbb83fb4acf7a89d9491e11024803/LewisOrton/tailremote",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "speakers": [
       "Alex",
       "Jordan"
