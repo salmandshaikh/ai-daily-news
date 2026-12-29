@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:35:25.257896",
+  "updated": "2026-12-29T00:20:34.877707",
   "articles": [
     {
       "source": "RSS",
@@ -154,48 +154,88 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "published": "2026-12-28T00:19:36",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "published": "2026-12-28T20:16:25",
       "description": "",
-      "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+      "image": "data/images/a0e1e35814d1f2cc653855c59d29002c.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "published": "2026-12-28T00:21:13",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "published": "2026-12-28T19:39:32",
       "description": "",
-      "image": "data/images/13d71e6960b163deb4293f655d9bc016.png",
+      "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "published": "2026-12-27T15:05:27",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "published": "2026-12-28T20:39:24",
       "description": "",
-      "image": "data/images/7ecc271db4feea0fe719f144493f76db.png",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/067cee50-11b7-4f14-9d83-7f99d00ca5b5/CROPPED-X2_at_Six_Flags_Magic_Mountain__13207997173_.jpg?t=1794861540",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "published": "2026-12-27T13:29:24",
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "published": "2026-12-27T02:22:32",
       "description": "",
-      "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "image": "data/images/5da694cb810b86c284f0cf975d53b7d3.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "published": "2026-12-28T21:28:47",
+      "description": "",
+      "image": "https://opengraph.githubassets.com/4f8ab2c18aa58f82ab1094f57d1166e0e2aa12c297ac573031f28bc5150e3d26/facebookresearch/stem-fission",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "published": "2026-12-28T20:15:36",
+      "description": "",
+      "image": "https://repository-images.githubusercontent.com/1515501756/cfbbe3a5-05e5-41b2-b35e-2bc89997670e",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "published": "2026-12-26T19:49:28",
+      "description": "",
+      "image": "https://bartkolendowski.com/content/images/biology-is-not-math-social.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "published": "2026-12-28T07:39:31",
+      "description": "",
+      "image": "data/images/5d1899b64c0710b217f46539ca73cc4e.png",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "speakers": [
       "Alex",
       "Jordan"
