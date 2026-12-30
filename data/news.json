@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:18:07.282868",
+  "updated": "2026-12-30T01:00:03.359013",
   "articles": [
     {
       "source": "RSS",
@@ -158,23 +158,13 @@
       "url": "https://github.com/simeronAI/marlin",
       "published": "2026-12-29T15:45:09",
       "description": "",
-      "image": "https://opengraph.githubassets.com/e25e600ccdfb7d7fe0c9b9ba01085014ef8241fe22d9226b074a72fe6d836a90/simeronAI/marlin",
+      "image": "https://opengraph.githubassets.com/22aa876a6fba4f41453fade7286a9b24c7796cdcb77dd1af9eab760436b79aef/simeronAI/marlin",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "published": "2026-12-29T11:37:46",
-      "description": "",
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Building language models from scratch [video]",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
       "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "published": "2026-12-29T16:30:26",
       "description": "",
@@ -184,48 +174,38 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "published": "2026-12-29T14:34:56",
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "published": "2026-12-29T11:30:35",
       "description": "",
-      "image": "https://kantiai.com/og-image.png",
+      "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "published": "2026-12-29T01:30:04",
+      "title": "Oooops they did it again",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "published": "2026-12-30T00:04:58",
       "description": "",
-      "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+      "image": "data/images/d13540e3a23ae1e7e58cf7c780dc121c.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "published": "2026-12-29T16:35:56",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "published": "2026-12-29T05:12:17",
       "description": "",
-      "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "TSMC is looking to raise prices by 5% to 10% next year",
-      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-      "published": "2026-12-29T16:49:53",
-      "description": "",
-      "image": "data/images/6e0be7fdf5befef06ec01a7ac4d4e30d.png",
+      "image": "https://melb.now/card.jpg",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "speakers": [
       "Alex",
       "Jordan"
