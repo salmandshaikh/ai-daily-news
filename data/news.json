@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:23:22.362557",
+  "updated": "2026-12-30T18:47:17.505484",
   "articles": [
     {
       "source": "RSS",
@@ -154,6 +154,36 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "published": "2026-12-30T16:50:14",
+      "description": "",
+      "image": "https://ladybird.org/assets/img/logo-new.webp",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "published": "2026-12-30T16:38:29",
+      "description": "",
+      "image": "data/images/e0720855ecc490959cf4820cd04b3626.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "published": "2026-12-27T20:21:44",
+      "description": "",
+      "image": "data/images/46529d7536308c9f96a68a004f5ebb67.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Beating Neural Nets with Code",
       "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "published": "2026-12-30T06:35:19",
@@ -164,41 +194,11 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "published": "2026-12-29T15:45:09",
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "published": "2026-12-30T18:09:34",
       "description": "",
-      "image": "https://opengraph.githubassets.com/beb4612adbc7ac481f1d8c3e8f8cb81bc63829a63e61b8dcc5d5e4752b5f1808/simeronAI/marlin",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "published": "2026-12-29T16:30:26",
-      "description": "",
-      "image": "https://static.media.ccc.de/media/congress/2026/3594-02a3e117-54a5-5cb9-9cba-91356447ac05_preview.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/",
-      "published": "2026-12-29T06:07:01",
-      "description": "",
-      "image": "https://glyphs.maxbridgland.com/share.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "published": "2026-12-29T11:30:35",
-      "description": "",
-      "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
+      "image": "data/images/444e2955f8163060ab7b882845bb2224.png",
       "summary": "Summary unavailable."
     }
   ],
