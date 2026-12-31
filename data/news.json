@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:47:17.505484",
+  "updated": "2026-12-31T00:42:40.564363",
   "articles": [
     {
       "source": "RSS",
@@ -174,38 +174,58 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "published": "2026-12-27T20:21:44",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "published": "2026-12-30T21:55:29",
       "description": "",
-      "image": "data/images/46529d7536308c9f96a68a004f5ebb67.png",
+      "image": "data/images/a888f0fb03a7bc6400b02d80b565b0b5.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "published": "2026-12-30T06:35:19",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "published": "2026-12-30T22:34:47",
       "description": "",
-      "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "summary": "Summary unavailable."
     },
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "published": "2026-12-30T00:04:58",
+      "description": "",
+      "image": "data/images/5dfbb93a6554fb48bc1b8b3c6d4f463e.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "published": "2026-12-30T23:16:43",
+      "description": "",
+      "image": "https://substackcdn.com/image/fetch/$s_!6HIS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.3406!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d6dafa3-6e8c-495f-a1ea-c1b50e105120_600x800.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "published": "2026-12-30T18:09:34",
       "description": "",
-      "image": "data/images/444e2955f8163060ab7b882845bb2224.png",
+      "image": "data/images/5d59a1e7f3c8e1ec8bb0b6fa4f0204a5.png",
       "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "speakers": [
       "Alex",
       "Jordan"
