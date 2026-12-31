@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:42:39.250454",
+  "updated": "2026-12-31T19:08:01.099023",
   "articles": [
     {
       "source": "RSS",
@@ -104,6 +104,16 @@
     {
       "source": "RSS",
       "source_name": "Hugging Face - Blog",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "description": "",
+      "image": "data/images/4af92b61d71762011251e5e26933883e.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "RSS",
+      "source_name": "Hugging Face - Blog",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "published": "Mon, 21 Dec 2026 18:12:39 GMT",
@@ -142,13 +152,73 @@
       "summary": "Summary unavailable."
     },
     {
-      "source": "RSS",
-      "source_name": "Hugging Face - Blog",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "published": "Thu, 17 Dec 2026 17:52:43 GMT",
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "published": "2026-12-31T15:01:25",
       "description": "",
-      "image": "data/images/d7bdb19bc3cd05a633397cf46cd83516.png",
+      "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "published": "2026-12-29T13:33:18",
+      "description": "",
+      "image": "https://petapixel.com/assets/uploads/2026/12/vinylrecord-photo-deposit.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "published": "2026-12-31T16:22:24",
+      "description": "",
+      "image": "https://cdn.mos.cms.futurecdn.net/zyXAyc2V5GoqBmRjfWRAxk-1920-80.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "published": "2026-12-29T15:18:35",
+      "description": "",
+      "image": "https://aartaka.me/assets/plaintext-formats.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "published": "2026-12-29T14:11:20",
+      "description": "",
+      "image": "https://foxmot.com/share.png?v=8b8cc5881a",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "published": "2026-12-30T14:51:36",
+      "description": "",
+      "image": "https://storage.ghost.io/c/ee/75/ee752601-b00a-4462-8adc-9ba02679db9f/content/images/2026/12/2026-12-29-jd-suqian-operations-centres-press-1.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "published": "2026-12-31T15:09:24",
+      "description": "",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
       "summary": "Summary unavailable."
     },
     {
@@ -159,46 +229,6 @@
       "published": "2026-12-31T09:16:33",
       "description": "",
       "image": "data/images/f6ba41149d15dc0fa9694e18390ab923.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "published": "2026-12-30T16:50:14",
-      "description": "",
-      "image": "https://ladybird.org/assets/img/logo-new.webp",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "published": "2026-12-31T08:00:01",
-      "description": "",
-      "image": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "published": "2026-12-30T16:38:29",
-      "description": "",
-      "image": "data/images/e0720855ecc490959cf4820cd04b3626.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Oooops they did it again [video]",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "published": "2026-12-30T00:04:58",
-      "description": "",
-      "image": "data/images/5dfbb93a6554fb48bc1b8b3c6d4f463e.png",
       "summary": "Summary unavailable."
     }
   ],
