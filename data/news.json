@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:58:21.601392",
+  "updated": "2027-01-02T10:56:28.352361",
   "articles": [
     {
       "source": "RSS",
@@ -154,6 +154,26 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "2027-01-02T01:14:47",
+      "description": "",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "published": "2026-12-31T08:43:21",
+      "description": "",
+      "image": "data/images/1ad5ae80502cf6717ee1b70ba8d8c297.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "Detecting speech without AI in just 18 KiB of C",
       "url": "https://arxiv.org/abs/2612.49265",
       "published": "2027-01-01T20:54:03",
@@ -164,11 +184,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "published": "2027-01-01T12:46:10",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "published": "2026-12-31T18:35:42",
       "description": "",
-      "image": "data/images/b5dfb08784a01e5d37518586322b0cdc.png",
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "published": "2027-01-01T21:44:14",
+      "description": "",
+      "image": "https://spacexsi.com/legal/terms-of-service/opengraph-image-18vxtw.png?opengraph-image.437xi4qkm2opz.png?dpl=171e1e6575cae28df62033340afe0efecea57dd8",
       "summary": "Summary unavailable."
     },
     {
@@ -179,26 +209,6 @@
       "published": "2027-01-01T15:42:20",
       "description": "",
       "image": "data/images/5de23c51064d5401fc02c0249f4e77e4.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Forest Trail",
-      "url": "https://foresttrail.pages.dev/",
-      "published": "2026-12-30T23:01:17",
-      "description": "",
-      "image": "https://foresttrail.pages.dev/card.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "published": "2026-12-31T18:35:42",
-      "description": "",
-      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
       "summary": "Summary unavailable."
     }
   ],
