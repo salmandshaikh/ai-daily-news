@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:07:41.244574",
+  "updated": "2027-01-02T00:58:21.601392",
   "articles": [
     {
       "source": "RSS",
@@ -154,61 +154,21 @@
     {
       "source": "Hacker News",
       "source_name": "Hacker News",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "published": "2027-01-01T20:54:03",
+      "description": "",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "published": "2027-01-01T12:46:10",
       "description": "",
       "image": "data/images/b5dfb08784a01e5d37518586322b0cdc.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "published": "2027-01-01T15:09:29",
-      "description": "",
-      "image": "https://standardebooks.org/images/old-library@2x.jpg",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "published": "2026-12-31T18:35:42",
-      "description": "",
-      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "published": "2027-01-01T15:04:49",
-      "description": "",
-      "image": "data/images/0ed97fca8b8301ac12c5a00efd3e6922.png",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "DINO.mp4: A tiny vision model compiled to H.264",
-      "url": "https://github.com/dimentary/dino-mp4",
-      "published": "2027-01-01T15:29:57",
-      "description": "",
-      "image": "https://opengraph.githubassets.com/83f34fd012833814b2438c52000b9d5834826a494224fe242b2387a60de4bf97/dimentary/dino-mp4",
-      "summary": "Summary unavailable."
-    },
-    {
-      "source": "Hacker News",
-      "source_name": "Hacker News",
-      "title": "A list of disposable email domains",
-      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "published": "2027-01-01T17:06:39",
-      "description": "",
-      "image": "https://repository-images.githubusercontent.com/23594485/13b0c887-bf08-4161-93f2-33091951ce2e",
       "summary": "Summary unavailable."
     },
     {
@@ -220,12 +180,32 @@
       "description": "",
       "image": "data/images/5de23c51064d5401fc02c0249f4e77e4.png",
       "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "Forest Trail",
+      "url": "https://foresttrail.pages.dev/",
+      "published": "2026-12-30T23:01:17",
+      "description": "",
+      "image": "https://foresttrail.pages.dev/card.jpg",
+      "summary": "Summary unavailable."
+    },
+    {
+      "source": "Hacker News",
+      "source_name": "Hacker News",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "published": "2026-12-31T18:35:42",
+      "description": "",
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "summary": "Summary unavailable."
     }
   ],
   "podcast": {
     "file": "data/podcast/latest.mp3",
     "duration": 13,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "speakers": [
       "Alex",
       "Jordan"
